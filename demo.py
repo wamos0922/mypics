@@ -15,6 +15,7 @@
 
 
 # --- MANUAL EDIT LOGIC (Collects Input, Runs Process, Saves Previews) ---
+
 def run_manual_edit(img: Image.Image) -> Image.Image:
     print("\n--- Starting Manual Edit Mode (Enter values for 4 edits) ---")
 
@@ -64,10 +65,8 @@ def run_manual_edit(img: Image.Image) -> Image.Image:
     return img 
 
 
-
-
-
 # --- MAIN ENTRY POINT ---
+
 def main():
     INPUT_FILE = "sample_input.png"
     create_dummy_image(INPUT_FILE)
@@ -129,4 +128,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
